@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AIActress.app provides an AI-powered casting studio that generates fictional actors for stills and screen tests. Users describe a role and receive multiple synthetic candidate profiles, which can be used in visual media production without involving real performers. The platform offers a web interface and a remote MCP (OAuth) for integration, though no public REST documentation is currently available. It aims to streamline creative workflows while ensuring generated characters are fully fictional and copyright‑free.
+AIActress.app provides an AI‑driven casting studio that generates fictional actors for stills and screen tests. Users describe a role and receive four unique, non‑existent candidates, which can be cast and reused in visual media. The service includes a remote MCP OAuth endpoint for integration.
 
-**Areas:** Company
+**Areas:** Company · AI · Casting · Media · Generation
 
 ## AIActress.app on APIs.io
 
@@ -74,7 +74,7 @@ Everything profiled for AIActress.app is published on APIs.io rather than in thi
 
 ### APIs (1)
 
-- [AIActress MCP](https://apis.io/apis/aiactress-app/aiactress-mcp/) — AIActress.app provides a remote MCP (OAuth) for casting fictional actors via a JSON-RPC interface.
+- [AIActress MCP](https://apis.io/apis/aiactress-app/aiactress-mcp/) — AIActress.app MCP provides OAuth‑protected casting call integration for generating fictional actors.
 
 ### Published properties
 
@@ -106,18 +106,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 21.7** — emerging · rubric 0.27.0 · scored 2026-12-07
+**Kin Score 19.1** — emerging · rubric 0.30.0 · scored 2026-12-07
 
 | Facet | Score |
 |---|---|
-| Discoverability | 56.7 |
+| Discoverability | 64.3 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 16.7 |
-| Access clarity | 60.0 |
+| Access clarity | 48.5 |
 
-**Agent readiness 21.8** — agent-aware
+**Agent readiness 24.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -132,7 +132,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -143,8 +143,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aiactress-app/](https://apis.io/providers/aiactress-app/).
 
